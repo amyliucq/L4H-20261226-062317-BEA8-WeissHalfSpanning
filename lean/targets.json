@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9bd7c6b98c11cb4e728c7c7b4d257412ac25186894f25c46e3efb2720d834bba",
-      "source": {
-        "revision": "31a78aebbe2b3660606e09d5dccde63068b526a5",
-        "path": "README.md",
-        "sha256": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb",
-        "authors": [
-          "Philip Weiss"
-        ],
-        "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, question before the first horizontal rule.",
-        "prior_credit": "Philip Weiss asked the question. Ming-Chih Kao obtained partial results. The contributor cenyejinxi recorded an earlier Lean statement in Open Math Agents."
-      },
       "reading": {
         "en": {
           "statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nAre there infinitely many positive integers $n$ for which some graph $G$ on $n$ vertices satisfies $2c(G)=s(G)$?",
@@ -35,7 +23,43 @@
           "title": "恰有一半生成子图连通的图能否有无穷多种阶数",
           "value": "问题在于所有可行阶数是否无界。已有的密度必要条件仍未给出答案。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Only positive orders are needed. Adding or deleting order zero cannot affect infinitude. No connectedness or regularity hypothesis is imposed on the input.",
+        "correspondence": {
+          "conclusion": "Are there infinitely many positive integers $n$ for which some graph $G$ on $n$ vertices satisfies $2c(G)=s(G)$?",
+          "correspondence": "An infinite set of distinct orders is required. Every spanning graph uses precisely the original labeled vertices. Twice the connected count must be the total, including when the edge set is empty.",
+          "definitions": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+          "hypotheses": "All positive orders in the stated range and arbitrary simple graphs of that order.",
+          "reviewer": "site-review-TZR3T4U8jNwSL-IUnec4VeQP5MDnJBP6vWei9KP8FKI",
+          "scope": "Only positive orders are needed. Adding or deleting order zero cannot affect infinitude. No connectedness or regularity hypothesis is imposed on the input.",
+          "source_statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nAre there infinitely many positive integers $n$ for which some graph $G$ on $n$ vertices satisfies $2c(G)=s(G)$?"
+        },
+        "dependencies": "Finite set cardinality, the simple graph order, connectivity and adjacency under a bijection.",
+        "domains": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+        "evidence": {
+          "audit_sha256": "4c3257b759c9259cc6244479c0bf49792d9b365c6952f0a0544f0ab8fe572385",
+          "owner_pull_request": 1,
+          "proposal_sha256": "92bbbaa49bade9b9d0febf017b38b6f0894de5a9420ec8967badb301aa6d96d7"
+        },
+        "nonvacuity": "The graph with two vertices and one edge has exactly one connected spanning subgraph out of two. Every explicit edge list defines an undirected graph by symmetrization.",
+        "preparer": "site-publication-31a78aebbe2b3660606e09d5dccde63068b526a5",
+        "reviewer": "site-review-TZR3T4U8jNwSL-IUnec4VeQP5MDnJBP6vWei9KP8FKI",
+        "source_sha256": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb",
+        "target_digest": "9bd7c6b98c11cb4e728c7c7b4d257412ac25186894f25c46e3efb2720d834bba"
+      },
+      "source": {
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, question before the first horizontal rule.",
+        "path": "README.md",
+        "prior_credit": "Philip Weiss asked the question. Ming-Chih Kao obtained partial results. The contributor cenyejinxi recorded an earlier Lean statement in Open Math Agents.",
+        "revision": "31a78aebbe2b3660606e09d5dccde63068b526a5",
+        "sha256": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb"
+      },
+      "state": "ready",
+      "target_digest": "9bd7c6b98c11cb4e728c7c7b4d257412ac25186894f25c46e3efb2720d834bba"
     }
   }
 }

@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple graph",
+      "id": "simple",
+      "lean_fragment": "SimpleGraph (Fin n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "spanning subgraphs",
+      "id": "spanning",
+      "lean_fragment": "{H | H ≤ G}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "spanning subgraphs connected",
+      "id": "connected",
+      "lean_fragment": "{H | H ≤ G ∧ H.Connected}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly half of its spanning subgraphs connected",
+      "id": "half",
+      "lean_fragment": "2 * (weissConnectedSpanning G).ncard = (weissSpanning G).ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many integers",
+      "id": "unbounded",
+      "lean_fragment": "{n : ℕ | 1 ≤ n ∧ ∃ G : SimpleGraph (Fin n), weissHalf G}.Infinite",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-31a78aebbe2b3660606e09d5dccde63068b526a5",
+  "reading": {
+    "en": {
+      "contribution": "The question asks whether the set of possible orders is unbounded. Necessary density conditions leave this open.",
+      "credit": "Philip Weiss asked the question. Ming-Chih Kao obtained partial results. The contributor cenyejinxi recorded an earlier Lean statement in Open Math Agents.",
+      "motivation": "Keeping each edge independently with equal chances of retention and deletion makes all edge subsets equally likely. Can connectivity have probability one half at arbitrarily large orders?",
+      "statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nAre there infinitely many positive integers $n$ for which some graph $G$ on $n$ vertices satisfies $2c(G)=s(G)$?",
+      "title": "Infinitely many orders with half of the spanning subgraphs connected"
+    },
+    "zh": {
+      "contribution": "问题在于所有可行阶数是否无界。已有的密度必要条件仍未给出答案。",
+      "credit": "Philip Weiss 提出问题，Ming-Chih Kao 给出部分结果。贡献者 cenyejinxi 在 Open Math Agents 中写下过该问题的 Lean 声明。",
+      "motivation": "每条边独立地以相同概率保留或删除，所有边子集便等可能。图的阶数任意大时，连通概率仍有可能恰好等于一半吗？",
+      "statement": "设 $G$ 为有限无向简单图。生成子图保留全部顶点，边集取原边集的任意子集。记所有选法数为 $s(G)$，其中得到连通图的选法数为 $c(G)$。不同边集分别计数。\n\n是否有无穷多个正整数 $n$，使得存在一个有 $n$ 个顶点的图 $G$ 满足 $2c(G)=s(G)$？",
+      "title": "恰有一半生成子图连通的图能否有无穷多种阶数"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-062317-BEA8-WeissHalfSpanning",
+  "review_scope": {
+    "boundary_cases": "Only positive orders are needed. Adding or deleting order zero cannot affect infinitude. No connectedness or regularity hypothesis is imposed on the input.",
+    "correspondence": {
+      "conclusion": "Are there infinitely many positive integers $n$ for which some graph $G$ on $n$ vertices satisfies $2c(G)=s(G)$?",
+      "correspondence": "An infinite set of distinct orders is required. Every spanning graph uses precisely the original labeled vertices. Twice the connected count must be the total, including when the edge set is empty.",
+      "definitions": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+      "hypotheses": "All positive orders in the stated range and arbitrary simple graphs of that order.",
+      "reviewer": "site-review-TZR3T4U8jNwSL-IUnec4VeQP5MDnJBP6vWei9KP8FKI",
+      "scope": "Only positive orders are needed. Adding or deleting order zero cannot affect infinitude. No connectedness or regularity hypothesis is imposed on the input.",
+      "source_statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nAre there infinitely many positive integers $n$ for which some graph $G$ on $n$ vertices satisfies $2c(G)=s(G)$?"
+    },
+    "dependencies": "Finite set cardinality, the simple graph order, connectivity and adjacency under a bijection.",
+    "domains": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+    "nonvacuity": "The graph with two vertices and one edge has exactly one connected spanning subgraph out of two. Every explicit edge list defines an undirected graph by symmetrization.",
+    "preparer": "site-publication-31a78aebbe2b3660606e09d5dccde63068b526a5",
+    "reviewer": "site-review-TZR3T4U8jNwSL-IUnec4VeQP5MDnJBP6vWei9KP8FKI",
+    "source_sha256": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb",
+    "target_digest": "9bd7c6b98c11cb4e728c7c7b4d257412ac25186894f25c46e3efb2720d834bba"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Philip Weiss"
+    ],
+    "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, question before the first horizontal rule.",
+    "path": "README.md",
+    "prior_credit": "Philip Weiss asked the question. Ming-Chih Kao obtained partial results. The contributor cenyejinxi recorded an earlier Lean statement in Open Math Agents.",
+    "revision": "31a78aebbe2b3660606e09d5dccde63068b526a5",
+    "sha256": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb"
+  },
+  "source_digest": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb",
+  "sources": {
+    "README.md": {
+      "sha256": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected\nimport Mathlib.Data.Set.Card\n\ndef weissSpanning {n : ℕ} (G : SimpleGraph (Fin n)) : Set (SimpleGraph (Fin n)) :=\n  {H | H ≤ G}\n\ndef weissConnectedSpanning {n : ℕ} (G : SimpleGraph (Fin n)) : Set (SimpleGraph (Fin n)) :=\n  {H | H ≤ G ∧ H.Connected}\n\ndef weissHalf {n : ℕ} (G : SimpleGraph (Fin n)) : Prop :=\n  2 * (weissConnectedSpanning G).ncard = (weissSpanning G).ncard\n\ndef wishpool_target_prop : Prop :=\n  {n : ℕ | 1 ≤ n ∧ ∃ G : SimpleGraph (Fin n), weissHalf G}.Infinite\n",
+    "state": "preparing",
+    "target_digest": "9bd7c6b98c11cb4e728c7c7b4d257412ac25186894f25c46e3efb2720d834bba"
+  },
+  "target_id": "proposition"
+}

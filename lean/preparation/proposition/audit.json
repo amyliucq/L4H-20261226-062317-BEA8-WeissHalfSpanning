@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The one-vertex graph is permitted and has no edges. A zero-vertex graph cannot affect infinitude.",
+      "clause": "simple",
+      "conclusion": "The answer therefore concerns finite simple undirected graphs at the stated orders.",
+      "definitions": "SimpleGraph adjacency is symmetric and irreflexive. It cannot represent parallel edges.",
+      "dependencies": "SimpleGraph and Fin give the graph carrier and exact notion of adjacency.",
+      "hypotheses": "A natural number fixes the number of vertices, with each vertex labeled by an element of Fin n.",
+      "nonvacuity": "A single edge on two vertices is an eligible simple graph.",
+      "quantifiers": "The arbitrary graph variables range over every simple graph on the finite vertex labels.",
+      "scope_and_credit": "This is the domain of Philip Weiss's MathOverflow question and its printed examples.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty edge subset and full edge subset are both included in the total.",
+      "clause": "spanning",
+      "conclusion": "The count includes one graph for every retained subset of the original unordered edges.",
+      "definitions": "Graph order H ≤ G means that every edge in H is an edge in G.",
+      "dependencies": "An undirected graph is determined by its unordered edge set, so there are two choices per edge.",
+      "hypotheses": "The vertex set is fixed, including vertices isolated by the edge deletions.",
+      "nonvacuity": "The one-edge graph has a spanning graph with the edge and a spanning graph without it.",
+      "quantifiers": "The collection ranges over all graphs on the same finite vertex set whose adjacencies occur in G.",
+      "scope_and_credit": "The inclusion relation encodes Weiss's phrase spanning subgraph without changing the vertices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The edgeless one-vertex graph is connected, while deleting the only edge of a two-vertex graph disconnects it.",
+      "clause": "connected",
+      "conclusion": "The cardinality counts precisely the connected spanning subgraphs.",
+      "definitions": "Mathlib Connected requires a nonempty vertex set with a walk joining each pair of vertices.",
+      "dependencies": "The sets being counted are finite. Nat-valued set cardinality therefore gives their literal sizes.",
+      "hypotheses": "Each counted graph still has the original vertices and only edges retained from G.",
+      "nonvacuity": "All four connecting subgraphs of the triangle can be listed as three paths and the triangle itself.",
+      "quantifiers": "The connected count ranges over the same subgraphs with an additional connectedness condition.",
+      "scope_and_credit": "This is Weiss's connected spanning count and agrees with the edge-subset convention in the later literature.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For no edges the total is one, so twice an integer can never equal it. This avoids a truncated exponent at zero.",
+      "clause": "half",
+      "conclusion": "Equality says precisely that the fraction of connecting choices is one half.",
+      "definitions": "It compares twice the number of connected spanning subgraphs with the total spanning count.",
+      "dependencies": "Integer cardinalities and the edge-set bijection give the exact probability comparison without rounding.",
+      "hypotheses": "The total is the positive power of two obtained by freely retaining each edge.",
+      "nonvacuity": "The single edge contributes one connecting choice out of two and satisfies the equation.",
+      "quantifiers": "The equation is applied to each graph at the order being compared.",
+      "scope_and_credit": "The equation formalizes the ratio in the opening question and in the reported counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Known orders two and three and the finite list through twelve cannot alone prove infinitude.",
+      "clause": "unbounded",
+      "conclusion": "Proving this proposition yields arbitrarily large examples, and refuting it gives only finitely many orders.",
+      "definitions": "The infinite set consists of sizes at least one for which an existential graph satisfies weissHalf.",
+      "dependencies": "An infinite subset of the naturals is unbounded, and a bounded subset is finite.",
+      "hypotheses": "No connectedness hypothesis on G is assumed separately. The positive total and half equality enforce a connected example.",
+      "nonvacuity": "The one-edge graph supplies a member of the set. The source and the target leave infinitude open.",
+      "quantifiers": "Infinitely many natural orders are required, and each order may use a different graph.",
+      "scope_and_credit": "Weiss posed the question without choosing an answer. The pinned Open Math Agents declaration still has a proof placeholder.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "92bbbaa49bade9b9d0febf017b38b6f0894de5a9420ec8967badb301aa6d96d7",
+  "repository": "lean4human/L4H-20261226-062317-BEA8-WeissHalfSpanning",
+  "reviewer_operation": "site-review-TZR3T4U8jNwSL-IUnec4VeQP5MDnJBP6vWei9KP8FKI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first revision asks for infinitely many orders. The exact Lean predicate takes true graph cardinalities and an infinite set of orders, leaving the original answer open. The registered Open Math Agents version is a statement with a proof placeholder, and the later density bounds do not give general infinitude. A proof or disproof resolves the question for the full unbounded set of orders.",
+  "source_digest": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb",
+  "target_id": "proposition"
+}
