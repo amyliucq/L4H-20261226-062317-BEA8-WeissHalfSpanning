@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-062317-BEA8-WeissHalfSpanning",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9bd7c6b98c11cb4e728c7c7b4d257412ac25186894f25c46e3efb2720d834bba",
+      "source": {
+        "revision": "31a78aebbe2b3660606e09d5dccde63068b526a5",
+        "path": "README.md",
+        "sha256": "b0bc9ecda5307193e757f046d9798c09bb664d4dfd10631260559c99894761bb",
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, question before the first horizontal rule.",
+        "prior_credit": "Philip Weiss asked the question. Ming-Chih Kao obtained partial results. The contributor cenyejinxi recorded an earlier Lean statement in Open Math Agents."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nAre there infinitely many positive integers $n$ for which some graph $G$ on $n$ vertices satisfies $2c(G)=s(G)$?",
+          "title": "Infinitely many orders with half of the spanning subgraphs connected",
+          "value": "The question asks whether the set of possible orders is unbounded. Necessary density conditions leave this open."
+        },
+        "zh": {
+          "statement": "设 $G$ 为有限无向简单图。生成子图保留全部顶点，边集取原边集的任意子集。记所有选法数为 $s(G)$，其中得到连通图的选法数为 $c(G)$。不同边集分别计数。\n\n是否有无穷多个正整数 $n$，使得存在一个有 $n$ 个顶点的图 $G$ 满足 $2c(G)=s(G)$？",
+          "title": "恰有一半生成子图连通的图能否有无穷多种阶数",
+          "value": "问题在于所有可行阶数是否无界。已有的密度必要条件仍未给出答案。"
+        }
+      }
+    }
+  }
 }
